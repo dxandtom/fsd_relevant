@@ -5,17 +5,34 @@
     "signals": {
       "keywords_text": {},
       "keywords_code": {
+        "特斯拉辅助驾驶": {
+          "count": 1,
+          "source": "code",
+          "contexts": [
+            ":\"Product\",\"@id\":\"https://www.tesla.cn/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",\"brand\":{\"@type\":\"Brand\","
+          ]
+        },
+        "FSD": {
+          "count": 3,
+          "source": "code",
+          "contexts": [
+            "\"ListItem\",\"position\":4,\"item\":{\"@id\":\"https://www.tesla.cn/fsd#product\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@id\":\"",
+            "e\":\"Tesla\"}},{\"@type\":\"Product\",\"@id\":\"https://www.tesla.cn/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",",
+            "n/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Tesla\"}},{\"@type\":\"Produc"
+          ]
+        },
         "China": {
           "count": 2,
           "source": "code",
           "contexts": [
-            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_au\",\"d",
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"fr_ca\",\"e",
             "n\",\"nl_nl\",\"zh_tw\",\"en_gb\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
           ]
         }
       },
       "option_codes": [],
       "fsd_identifiers": [
+        "//www.tesla.cn/fsd",
         "FSD",
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
@@ -114,7 +131,7 @@
           "count": 7,
           "source": "code",
           "contexts": [
-            "\":3007,\"copy_id\":28504,\"language\":\"zh\",\"pricing_id\":154144,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
+            "\":3007,\"copy_id\":29173,\"language\":\"zh\",\"pricing_id\":154144,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
             "ptions\":[\"$APBS\",\"$SC04\"],\"isSaveDesignEnabled\":false,\"isFsdSubscriptionStaticUrlEnabled\":false,\"isDynamicRoundingEnabled\":false,\"is",
             "_AGREEMENT_CONSENT\"],\"showLegalConsentAfterPayX\":[],\"showFsdSubscriptionConsent\":false,\"showPrpLink\":false,\"showVAT\":true,\"showMyVAT"
           ]
@@ -244,18 +261,18 @@
           "count": 7,
           "source": "code",
           "contexts": [
-            "\":3023,\"copy_id\":28297,\"language\":\"zh\",\"pricing_id\":154154,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
+            "\":3023,\"copy_id\":29131,\"language\":\"zh\",\"pricing_id\":158612,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
             "ptions\":[\"$APBS\",\"$SC04\"],\"isSaveDesignEnabled\":false,\"isFsdSubscriptionStaticUrlEnabled\":false,\"isDynamicRoundingEnabled\":false,\"is",
             "_AGREEMENT_CONSENT\"],\"showLegalConsentAfterPayX\":[],\"showFsdSubscriptionConsent\":false,\"showPrpLink\":false,\"showVAT\":true,\"showMyVAT"
           ]
         },
         "China": {
-          "count": 5,
+          "count": 7,
           "source": "code",
           "contexts": [
             "{\"shape\":[{\"type\":\"circular\"}],\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]}},\"$WY19P\":{\"code\":\"$WY19P\",\"su",
-            "e\"}]},\"modely_l_configurator\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]}},\"paint_options\":{\"premium\":{\"",
-            "e\"}]},\"modely_l_configurator\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]}},\"paint_options\":{\"premium\":{\""
+            "ype\":\"image\"}]},\"modely_l_19\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]},\"21_uberturbine\":{\"asset\":[{\"u",
+            "e\"}]},\"modely_l_configurator\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"},{\"url\":\"MODELY_/wheel-20in-uberh"
           ]
         }
       },
@@ -307,6 +324,14 @@
     "signals": {
       "keywords_text": {},
       "keywords_code": {
+        "FSD": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "aph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.tesla.cn/fsd#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positio",
+            "tem\",\"position\":2,\"name\":\"404\",\"item\":\"https://www.tesla.cn/fsd\"}]}]} function sl_translate() {} sl_tr_start = sl_translate"
+          ]
+        },
         "China": {
           "count": 2,
           "source": "code",
@@ -318,12 +343,11 @@
       },
       "option_codes": [],
       "fsd_identifiers": [
-        "//www.tesla.cn/en_us/fsd",
         "//www.tesla.cn/fsd",
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
       "availability_lists": [],
-      "mentions_china": true,
+      "mentions_china": false,
       "price_mentions": []
     }
   },
@@ -368,11 +392,11 @@
       },
       "option_codes": [],
       "fsd_identifiers": [
-        "/zh_cn/fsd/safety",
+        "/fsd/safety",
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
       "availability_lists": [],
-      "mentions_china": true,
+      "mentions_china": false,
       "price_mentions": []
     }
   },
@@ -417,83 +441,10 @@
       },
       "option_codes": [],
       "fsd_identifiers": [
-        "//www.tesla.cn/en_us/support/fsd",
-        "//www.tesla.cn/support/fsd",
-        "/ar_AE/support/fsd",
-        "/ar_MA/support/fsd",
-        "/ar_QA/support/fsd",
-        "/ar_SA/support/fsd",
-        "/cs_CZ/support/fsd",
-        "/da_DK/support/fsd",
-        "/de_AT/support/fsd",
-        "/de_CH/support/fsd",
-        "/de_DE/support/fsd",
-        "/de_LU/support/fsd",
-        "/el_GR/support/fsd",
-        "/en_AE/support/fsd",
-        "/en_AU/support/fsd",
-        "/en_CA/support/fsd",
-        "/en_EU/support/fsd",
-        "/en_GB/support/fsd",
-        "/en_HK/support/fsd",
-        "/en_IE/support/fsd",
-        "/en_IN/support/fsd",
-        "/en_JO/support/fsd",
-        "/en_MO/support/fsd",
-        "/en_MT/support/fsd",
-        "/en_MY/support/fsd",
-        "/en_NZ/support/fsd",
-        "/en_PH/support/fsd",
-        "/en_PR/support/fsd",
-        "/en_QA/support/fsd",
-        "/en_SA/support/fsd",
-        "/en_SG/support/fsd",
-        "/en_TH/support/fsd",
-        "/en_ZA/support/fsd",
-        "/es_CL/support/fsd",
-        "/es_CO/support/fsd",
-        "/es_ES/support/fsd",
-        "/es_MX/support/fsd",
-        "/es_PR/support/fsd",
-        "/es_UY/support/fsd",
-        "/et_EE/support/fsd",
-        "/fi_FI/support/fsd",
-        "/fr_BE/support/fsd",
-        "/fr_CA/support/fsd",
-        "/fr_CH/support/fsd",
-        "/fr_FR/support/fsd",
-        "/fr_LU/support/fsd",
-        "/fr_MA/support/fsd",
-        "/he_IL/support/fsd",
-        "/hr_HR/support/fsd",
-        "/hu_HU/support/fsd",
-        "/is_IS/support/fsd",
-        "/it_CH/support/fsd",
-        "/it_IT/support/fsd",
-        "/ja_JP/support/fsd",
-        "/ko_KR/support/fsd",
-        "/lt_LT/support/fsd",
-        "/lv_LV/support/fsd",
-        "/nl_BE/support/fsd",
-        "/nl_NL/support/fsd",
-        "/no_NO/support/fsd",
-        "/pl_PL/support/fsd",
-        "/pt_PT/support/fsd",
-        "/ro_RO/support/fsd",
-        "/sk_SK/support/fsd",
-        "/sl_SI/support/fsd",
-        "/support/fsd",
-        "/sv_SE/support/fsd",
-        "/th_TH/support/fsd",
-        "/tr_TR/support/fsd",
-        "/zh_HK/support/fsd",
-        "/zh_MO/support/fsd",
-        "/zh_TW/support/fsd",
-        "/zh_cn/fsd/safety",
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
       "availability_lists": [],
-      "mentions_china": true,
+      "mentions_china": false,
       "price_mentions": []
     }
   },
@@ -503,6 +454,14 @@
     "signals": {
       "keywords_text": {},
       "keywords_code": {
+        "subscription": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "List\",\"@id\":\"https://www.tesla.cn/support/full-self-driving-subscriptions#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positi",
+            "404\",\"item\":\"https://www.tesla.cn/support/full-self-driving-subscriptions\"}]}]} function sl_translate() {} sl_tr_start = sl_translat"
+          ]
+        },
         "China": {
           "count": 2,
           "source": "code",
@@ -517,7 +476,7 @@
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
       "availability_lists": [],
-      "mentions_china": true,
+      "mentions_china": false,
       "price_mentions": []
     }
   },
@@ -527,6 +486,14 @@
     "signals": {
       "keywords_text": {},
       "keywords_code": {
+        "FSD": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "aph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.tesla.cn/fsd#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positio",
+            "tem\",\"position\":2,\"name\":\"404\",\"item\":\"https://www.tesla.cn/fsd\"}]}]} function sl_translate() {} sl_tr_start = sl_translate"
+          ]
+        },
         "China": {
           "count": 2,
           "source": "code",
@@ -538,12 +505,11 @@
       },
       "option_codes": [],
       "fsd_identifiers": [
-        "//www.tesla.cn/en_us/fsd",
         "//www.tesla.cn/fsd",
         "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
       ],
       "availability_lists": [],
-      "mentions_china": true,
+      "mentions_china": false,
       "price_mentions": []
     }
   },
@@ -749,7 +715,7 @@
           "count": 1,
           "source": "text",
           "contexts": [
-            "n to access \"http://www.tesla.com/support/full-self-driving-subscriptions\" on this server. Reference #18.466adc17.1791272720.3650337"
+            "n to access \"http://www.tesla.com/support/full-self-driving-subscriptions\" on this server. Reference #18.f4c83017.1796350636.41c581e"
           ]
         }
       },
@@ -770,7 +736,7 @@
           "count": 1,
           "source": "text",
           "contexts": [
-            "d You don't have permission to access \"http://www.tesla.com/fsd\" on this server. Reference #18.466adc17.1791272731.36537a5"
+            "d You don't have permission to access \"http://www.tesla.com/fsd\" on this server. Reference #18.1169dc17.1796350646.6412825"
           ]
         }
       },
@@ -806,7 +772,7 @@
           "count": 1,
           "source": "text",
           "contexts": [
-            "ccess \"http://www.tesla.com/zh_hk/support/full-self-driving-subscriptions\" on this server. Reference #18.f4c83017.1791272752.ce4b24f"
+            "ccess \"http://www.tesla.com/zh_hk/support/full-self-driving-subscriptions\" on this server. Reference #18.1169dc17.1796350668.6418a2f"
           ]
         }
       },
