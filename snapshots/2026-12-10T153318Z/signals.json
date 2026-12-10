@@ -1,0 +1,1062 @@
+{
+  "cn-home": {
+    "url": "https://www.tesla.cn/",
+    "status": 200,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "特斯拉辅助驾驶": {
+          "count": 5,
+          "source": "code",
+          "contexts": [
+            "ttps://www.tesla.cn/tesla-assisted-driving#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/tesla-assisted-driving\",\"brand",
+            "ps://www.tesla.cn/tesla-assisted-driving\"},\"description\":\"了解特斯拉辅助驾驶如何在您的监管下，辅助您在日常通勤，短途和长途旅行等场景中完成驾驶操作。\",\"image\":\"https://digit",
+            ":\"Product\",\"@id\":\"https://www.tesla.cn/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",\"brand\":{\"@type\":\"Brand\","
+          ]
+        },
+        "FSD": {
+          "count": 5,
+          "source": "code",
+          "contexts": [
+            "\"ListItem\",\"position\":5,\"item\":{\"@id\":\"https://www.tesla.cn/fsd#product\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@id\":\"",
+            "mbnail.jpg\"},{\"@type\":\"Product\",\"@id\":\"https://www.tesla.cn/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",",
+            "n/fsd#product\",\"name\":\"特斯拉辅助驾驶\",\"url\":\"https://www.tesla.cn/fsd\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Tesla\"},\"mainEntityOfPage"
+          ]
+        },
+        "Supervised": {
+          "count": 1,
+          "source": "code",
+          "contexts": [
+            "bile_for_portrait\":0,\"source_type\":1,\"video_alt_text\":\"FSD (Supervised) video\",\"third_party_embed_code\":\"\",\"desktop_video\":\"https:"
+          ]
+        },
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"fr_ca\",\"e",
+            "n\",\"nl_nl\",\"zh_tw\",\"en_gb\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "//www.tesla.cn/fsd",
+        "FSD",
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-model3-design": {
+    "url": "https://www.tesla.cn/model3/design",
+    "status": 200,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "完全自动驾驶": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "eselectLabel\":\"已选配置\",\"disclaimer\":\"目前可用的功能需要驾驶员主动进行监管，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "完成绝大多数的驾驶任务。\"},\"disclaimer\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "级。\",\"disclaimer_ineligible\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车"
+          ]
+        },
+        "全自动驾驶": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "selectLabel\":\"已选配置\",\"disclaimer\":\"目前可用的功能需要驾驶员主动进行监管，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "成绝大多数的驾驶任务。\"},\"disclaimer\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "。\",\"disclaimer_ineligible\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车"
+          ]
+        },
+        "智能辅助驾驶": {
+          "count": 6,
+          "source": "code",
+          "contexts": [
+            "tions\":[\"$APF2\"],\"required\":false,\"exclusive\":false,\"name\":\"智能辅助驾驶电脑\",\"extra_copy_formatted\":{\"title\":\"智能辅助驾驶电脑\",\"panelName\":\"",
+            "e\":false,\"name\":\"智能辅助驾驶电脑\",\"extra_copy_formatted\":{\"title\":\"智能辅助驾驶电脑\",\"panelName\":\"特斯拉辅助驾驶套件\",\"description\":\"Tesla 设计的该芯片专为计算机",
+            "计算机视觉技术而优化，能够将周围环境的细节渲染并显示在屏幕上。未来还会通过 OTA 软件更新不断升级完善，逐渐使车辆实现智能辅助驾驶（受制于车辆所在司法辖区的行政机关批准）。\"},\"extra_content_formatted\":{\"asset\":{"
+          ]
+        },
+        "特斯拉辅助驾驶": {
+          "count": 50,
+          "source": "code",
+          "contexts": [
+            "\"BASIC_AP_FEATURES\"}}]}}]}},\"$APF2\":{\"code\":\"$APF2\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price",
+            "},\"$APF2\":{\"code\":\"$APF2\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price\":64000,\"pricing\":[{\"type\"",
+            "\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price\":64000,\"pricing\":[{\"type\":\"base\",\"value\":64000,\"c"
+          ]
+        },
+        "订阅": {
+          "count": 8,
+          "source": "code",
+          "contexts": [
+            "description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 30 天，自新车交付日起计算。试用结束后可付费订阅。\",\"purchase-description3\":\"2.「高级车载娱乐服务年包」可在交付前选购，与免费试用期自动合并",
+            "n3\":\"2.「高级车载娱乐服务年包」可在交付前选购，与免费试用期自动合并。年包及免费试用期结束后不自动续费，可另行付费订阅高级车载娱乐服务。\",\"inventory-description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 3",
+            "description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 30 天，自新车交付日起计算。试用结束后可付费订阅。\"},\"extra_content_formatted\":{\"components\":[{\"type\":\"Title\""
+          ]
+        },
+        "即将推出": {
+          "count": 6,
+          "source": "code",
+          "contexts": [
+            ":[{\"items\":[\"标配电池 - 220 英里（EPA 预估值）（2018 年年末）\"]}]},\"title\":\"即将推出\",\"features\":{\"title\":\"即将推出\",\"notifyMe\":{\"content\":\"到货通知我\",\"",
+            "EPA 预估值）（2018 年年末）\"]}]},\"title\":\"即将推出\",\"features\":{\"title\":\"即将推出\",\"notifyMe\":{\"content\":\"到货通知我\",\"behavior\":[{\"type\":\"CONTAIN",
+            "ON\",\"content\":{\"type\":\"NOTIFY_ME\"}}]}},\"coming_soon_title\":\"即将推出\",\"base_35\":\"基础版 35,000 美元\",\"fall_17\":\"2018 年末\",\"standard_ra"
+          ]
+        },
+        "稍后推出": {
+          "count": 6,
+          "source": "code",
+          "contexts": [
+            "\"feature_list\":{\"default\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\",\"default_inelig",
+            "任务。\",\"default_ineligible\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\",\"default_eligib",
+            "驾驶任务。\",\"default_eligible\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\"},\"disclaimer\":\""
+          ]
+        },
+        "FSD": {
+          "count": 85,
+          "source": "code",
+          "contexts": [
+            "tLabel\":\"添加此功能\",\"deselectLabel\":\"已选配置\",\"description\":\" \",\"fsd_features\":{\"content\":\"了解更多\",\"behavior\":[{\"type\":\"CONTAINER\"",
+            "NER\",\"content\":{\"tag\":\"button\",\"props\":{\"data-should-open\":\"FSD_FEATURES\"},\"classNames\":[\"tds-btn tds-btn--tertiary\",\"tds-b",
+            "tn--tertiary\",\"tds-btn--small\",\"tds-text--center\"]}}]},\"add_fsd_package\":{\"content\":\"添加此功能\",\"behavior\":[{\"type\":\"ACTION\",\"c"
+          ]
+        },
+        "Supervised": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "y_loaded\":{\"asset\":[{\"icon\":\"Charge\",\"type\":\"icon\"}]}},\"fsd_supervised\":{\"basic\":{\"asset\":[{\"url\":\"COMMON/DailyDrive-m3.mp4\",\"type",
+            "y_loaded\":{\"asset\":[{\"icon\":\"Charge\",\"type\":\"icon\"}]}},\"fsd_supervised\":{\"basic\":{\"asset\":[{\"url\":\"COMMON/DailyDrive-m3.mp4\",\"type"
+          ]
+        },
+        "subscription": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "\":2854,\"copy_id\":27892,\"language\":\"zh\",\"pricing_id\":158818,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
+            "ptions\":[\"$APBS\",\"$SC04\"],\"isSaveDesignEnabled\":false,\"isFsdSubscriptionStaticUrlEnabled\":false,\"isDynamicRoundingEnabled\":false,\"is",
+            "_AGREEMENT_CONSENT\"],\"showLegalConsentAfterPayX\":[],\"showFsdSubscriptionConsent\":false,\"showPrpLink\":false,\"showVAT\":true,\"showMyVAT"
+          ]
+        },
+        "China": {
+          "count": 32,
+          "source": "code",
+          "contexts": [
+            "\"name\":\"Model 3 Standard Range Plus Rear-Wheel Drive (Tesla China 2022-01)\",\"range\":556,\"topspeed\":225,\"acceleration\":6.1,\"co",
+            "ata\":{\"name\":\"Performance Long Range All-Wheel Drive (Tesla China 2021-11)\",\"range\":675,\"postfix\":\"*\",\"topspeed\":261,\"acceler",
+            ":\"\",\"name\":\"\",\"rawData\":{\"name\":\"Standard Range Plus (Tesla China 2020-01)\",\"range\":445,\"topspeed\":225,\"acceleration\":5.6,\"co"
+          ]
+        }
+      },
+      "option_codes": [
+        "$APBS",
+        "$APF2",
+        "$APFU",
+        "$APPB"
+      ],
+      "fsd_identifiers": [
+        "App.fsdEligible",
+        "CustomGroups.FSD_GALLERY",
+        "FSD",
+        "FSD_AUTOPARK_CARD",
+        "FSD_COMPUTER_CARD",
+        "FSD_FEATURES",
+        "FSD_GALLERY",
+        "FSD_LANE_CHANGE_CARD",
+        "FSD_NAVIGATE_CARD",
+        "FSD_SUMMON_CARD",
+        "FSD_TRAFFIC_LIGHT_CARD",
+        "MODEL3/UI/FSDComputer.png",
+        "MODELY_/CN/fsd-cn-v3.mp4",
+        "add_fsd_package",
+        "fsdEligible",
+        "fsd_features",
+        "fsd_supervised",
+        "isAllowSunsetFSDinEditDesign",
+        "isFsdSubscriptionStaticUrlEnabled",
+        "remove_fsd_package",
+        "showFsdSubscriptionConsent",
+        "start_fsd"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-modely-design": {
+    "url": "https://www.tesla.cn/modely/design",
+    "status": 200,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "完全自动驾驶": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "eselectLabel\":\"已选配置\",\"disclaimer\":\"目前可用的功能需要驾驶员主动进行监管，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "完成绝大多数的驾驶任务。\"},\"disclaimer\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "级。\",\"disclaimer_ineligible\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车"
+          ]
+        },
+        "全自动驾驶": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "selectLabel\":\"已选配置\",\"disclaimer\":\"目前可用的功能需要驾驶员主动进行监管，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "成绝大多数的驾驶任务。\"},\"disclaimer\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车",
+            "。\",\"disclaimer_ineligible\":\"<br />目前可用的功能需要驾驶员主动进行监控，车辆尚未实现完全自动驾驶。未来推出的功能的激活和可用性还有赖于进一步研发及行政审批（可能会需要较长的时间）。随着辅助驾驶功能的进化及完善，您的车"
+          ]
+        },
+        "智能辅助驾驶": {
+          "count": 6,
+          "source": "code",
+          "contexts": [
+            "or\",\"options\":[],\"required\":false,\"exclusive\":false,\"name\":\"智能辅助驾驶\",\"extra_copy_formatted\":{\"aria_label\":\"竞速套件\"}},{\"code\":\"PAY",
+            "tions\":[\"$APF2\"],\"required\":false,\"exclusive\":false,\"name\":\"智能辅助驾驶电脑\",\"extra_copy_formatted\":{\"title\":\"特斯拉辅助驾驶套件\",\"panelName\":",
+            "计算机视觉技术而优化，能够将周围环境的细节渲染并显示在屏幕上。未来还会通过 OTA 软件更新不断升级完善，逐渐使车辆实现智能辅助驾驶（受制于车辆所在司法辖区的行政机关批准）。\"},\"extra_content_formatted\":{\"asset\":{"
+          ]
+        },
+        "特斯拉辅助驾驶": {
+          "count": 50,
+          "source": "code",
+          "contexts": [
+            "\"BASIC_AP_FEATURES\"}}]}}]}},\"$APF2\":{\"code\":\"$APF2\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price",
+            "},\"$APF2\":{\"code\":\"$APF2\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price\":64000,\"pricing\":[{\"type\"",
+            "\",\"name\":\"特斯拉辅助驾驶套件\",\"description\":\"特斯拉辅助驾驶套件\",\"long_name\":\"特斯拉辅助驾驶套件\",\"price\":64000,\"pricing\":[{\"type\":\"base\",\"value\":64000,\"c"
+          ]
+        },
+        "订阅": {
+          "count": 8,
+          "source": "code",
+          "contexts": [
+            "description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 30 天，自新车交付日起计算。试用结束后可付费订阅。\",\"purchase-description3\":\"2.「高级车载娱乐服务年包」可在交付前选购，与免费试用期自动合并",
+            "n3\":\"2.「高级车载娱乐服务年包」可在交付前选购，与免费试用期自动合并。年包及免费试用期结束后不自动续费，可另行付费订阅高级车载娱乐服务。\",\"inventory-description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 3",
+            "description3\":\"2.「高级车载娱乐服务包」的免费试用期限为 30 天，自新车交付日起计算。试用结束后可付费订阅。\"},\"extra_content_formatted\":{\"components\":[{\"type\":\"Title\""
+          ]
+        },
+        "稍后推出": {
+          "count": 6,
+          "source": "code",
+          "contexts": [
+            "\"feature_list\":{\"default\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\",\"default_inelig",
+            "任务。\",\"default_ineligible\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\",\"default_eligib",
+            "驾驶任务。\",\"default_eligible\":\"<br />包括「基础辅助驾驶」和「增强辅助驾驶」套件的全部功能。稍后推出特斯拉辅助驾驶功能。未来您的车辆将能够在驾驶员极少干预的情况下完成绝大多数的驾驶任务。\"},\"disclaimer\":\""
+          ]
+        },
+        "转移": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "公里延长保修服务获赠权益将显示在您的订单协议首页。2年/4万公里延长保修服务跟随有效订单赠送，交付后绑定车辆，不可取消或转移至其他车辆。如需升级至4年/8万公里延长保修服务，请在提车后前往特斯拉中心咨询详情。 \",\"behavior\":[{\"t",
+            "公里延长保修服务获赠权益将显示在您的订单协议首页。2年/4万公里延长保修服务跟随有效订单赠送，交付后绑定车辆，不可取消或转移至其他车辆。如需升级至4年/8万公里延长保修服务，请在提车后前往特斯拉中心咨询详情。 \",\"behavior\":[{\"t"
+          ]
+        },
+        "FSD": {
+          "count": 81,
+          "source": "code",
+          "contexts": [
+            "的进化及完善，您的车辆将通过 OTA 空中软件更新而持续升级。\",\"selectLabel\":\"添加此功能\",\"add_fsd_package\":{\"content\":\"添加此功能\",\"behavior\":[{\"type\":\"ACTION\",\"c",
+            "imary\",\"tds-btn--small\"]}}]},\"deselectLabel\":\"已选配置\",\"remove_fsd_package\":{\"content\":\"移除此功能\",\"behavior\":[{\"type\":\"ACTION\",\"c",
+            "lass\":[\"tds-btn\",\"tds-btn--tertiary\",\"tds-btn--small\"]}}]},\"fsd_features\":{\"content\":\"了解更多\",\"behavior\":[{\"type\":\"CONTAINER\""
+          ]
+        },
+        "subscription": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "\":2857,\"copy_id\":27893,\"language\":\"zh\",\"pricing_id\":158821,\"subscription_options\":{\"$APPB\":{\"code\":\"$APPB\",\"name\":\"Enhanced Autopilo",
+            "ptions\":[\"$APBS\",\"$SC04\"],\"isSaveDesignEnabled\":false,\"isFsdSubscriptionStaticUrlEnabled\":false,\"isDynamicRoundingEnabled\":false,\"is",
+            "_AGREEMENT_CONSENT\"],\"showLegalConsentAfterPayX\":[],\"showFsdSubscriptionConsent\":false,\"showPrpLink\":false,\"showVAT\":true,\"showMyVAT"
+          ]
+        },
+        "China": {
+          "count": 7,
+          "source": "code",
+          "contexts": [
+            "{\"shape\":[{\"type\":\"circular\"}],\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]}},\"$WY19P\":{\"code\":\"$WY19P\",\"su",
+            "ype\":\"image\"}]},\"modely_l_19\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"}]},\"21_uberturbine\":{\"asset\":[{\"u",
+            "e\"}]},\"modely_l_configurator\":{\"asset\":[{\"url\":\"MODELY_/19Machina_wheel.png\",\"type\":\"image\"},{\"url\":\"MODELY_/wheel-20in-uberh"
+          ]
+        }
+      },
+      "option_codes": [
+        "$APBS",
+        "$APF2",
+        "$APFU",
+        "$APPB"
+      ],
+      "fsd_identifiers": [
+        "/MODEL3/UI/FSDComputer.png",
+        "App.fsdEligible",
+        "CustomGroups.FSD_GALLERY",
+        "FSD",
+        "FSD_AUTOPARK_CARD",
+        "FSD_COMPUTER_CARD",
+        "FSD_FEATURES",
+        "FSD_GALLERY",
+        "FSD_LANE_CHANGE_CARD",
+        "FSD_NAVIGATE_CARD",
+        "FSD_SUMMON_CARD",
+        "FSD_TRAFFIC_LIGHT_CARD",
+        "MODELY_/CN/fsd-cn-v3.mp4",
+        "add_fsd_package",
+        "fsdEligible",
+        "fsd_features",
+        "isAllowSunsetFSDinEditDesign",
+        "isFsdSubscriptionStaticUrlEnabled",
+        "remove_fsd_package",
+        "showFsdSubscriptionConsent",
+        "start_fsd"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": [
+        {
+          "near": "转移",
+          "price": "4万"
+        },
+        {
+          "near": "转移",
+          "price": "8万"
+        }
+      ]
+    }
+  },
+  "cn-autopilot": {
+    "url": "https://www.tesla.cn/autopilot",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "FSD": {
+          "count": 5,
+          "source": "code",
+          "contexts": [
+            "aph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.tesla.cn/fsd#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positio",
+            "tem\",\"position\":2,\"name\":\"404\",\"item\":\"https://www.tesla.cn/fsd\"}]},{\"@type\":\"WebPage\",\"@id\":\"https://www.tesla.cn/fsd\",\"ur",
+            "a.cn/fsd\"}]},{\"@type\":\"WebPage\",\"@id\":\"https://www.tesla.cn/fsd\",\"url\":\"https://www.tesla.cn/fsd\",\"name\":\"404\",\"inLanguage\""
+          ]
+        },
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_au\",\"d",
+            "n_ae\",\"en_gb\",\"he_il\",\"en\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "//www.tesla.cn/fsd",
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-support-autopilot-notes": {
+    "url": "https://www.tesla.cn/support/autopilot-notes",
+    "status": 200,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"zh_cn\",\"z",
+            "isting\":{\"locale\":[\"zh_cn\",\"zh_tw\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-support-eap-trial": {
+    "url": "https://www.tesla.cn/support/enhanced-autopilot-trial",
+    "status": 403,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_au\",\"d",
+            "n_ae\",\"en_gb\",\"he_il\",\"en\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "/fsd/safety",
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-campaign-promo": {
+    "url": "https://www.tesla.cn/campaign/sales-promo-overview",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 7,
+          "source": "text",
+          "contexts": [
+            "的金额更高，则减免金额调整为后者 选购 Model S 现车 选购 Model X 现车 复购奖励 【老车主专属福利】 特斯拉辅助驾驶套件限时转移 本活动发布时间为 2026 年 12 月 4 日，最后更新时间为 2026 年 12 月 4 日 原车辆",
+            "时转移 本活动发布时间为 2026 年 12 月 4 日，最后更新时间为 2026 年 12 月 4 日 原车辆 ：搭载特斯拉辅助驾驶套件的任意一款 Tesla 车型。 新购车辆（增购或置换） ：Model S, Model 3, Model X, Mo",
+            "esla 车辆的账户持有人）在活动期间通过相同 Tesla 账户下单购买 Tesla 新车（新购车辆），可申请将原车辆的特斯拉辅助驾驶套件转移至新购车辆。需同意 特斯拉辅助驾驶套件转移申请书 ，符合活动规则并按新购车辆订单条件完成提车。 注意：目前并非所",
+            "相同 Tesla 账户下单购买 Tesla 新车（新购车辆），可申请将原车辆的特斯拉辅助驾驶套件转移至新购车辆。需同意 特斯拉辅助驾驶套件转移申请书 ，符合活动规则并按新购车辆订单条件完成提车。 注意：目前并非所有车型均可开通「特斯拉辅助驾驶套件」，可开",
+            "辆。需同意 特斯拉辅助驾驶套件转移申请书 ，符合活动规则并按新购车辆订单条件完成提车。 注意：目前并非所有车型均可开通「特斯拉辅助驾驶套件」，可开通的在售车型请参见 支持页面 ，后续将逐步覆盖更多车型。您的新购车辆在可开通「特斯拉辅助驾驶套件」功能之前，"
+          ]
+        },
+        "转移": {
+          "count": 4,
+          "source": "text",
+          "contexts": [
+            "调整为后者 选购 Model S 现车 选购 Model X 现车 复购奖励 【老车主专属福利】 特斯拉辅助驾驶套件限时转移 本活动发布时间为 2026 年 12 月 4 日，最后更新时间为 2026 年 12 月 4 日 原车辆 ：搭载特斯拉",
+            "户持有人）在活动期间通过相同 Tesla 账户下单购买 Tesla 新车（新购车辆），可申请将原车辆的特斯拉辅助驾驶套件转移至新购车辆。需同意 特斯拉辅助驾驶套件转移申请书 ，符合活动规则并按新购车辆订单条件完成提车。 注意：目前并非所有车型均",
+            "账户下单购买 Tesla 新车（新购车辆），可申请将原车辆的特斯拉辅助驾驶套件转移至新购车辆。需同意 特斯拉辅助驾驶套件转移申请书 ，符合活动规则并按新购车辆订单条件完成提车。 注意：目前并非所有车型均可开通「特斯拉辅助驾驶套件」，可开通的在售",
+            "逐步覆盖更多车型。您的新购车辆在可开通「特斯拉辅助驾驶套件」功能之前，标配「基础辅助驾驶套件」功能。在特斯拉辅助驾驶套件转移完成前，您不得将车辆移出您的 Tesla 账户。 【老车主专属福利】 复购奖励 本活动发布及开始时间为 2026 年 3"
+          ]
+        }
+      },
+      "keywords_code": {
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"zh_cn\"]},",
+            "ocale_existing\":{\"locale\":[\"zh_cn\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-support-fsd": {
+    "url": "https://www.tesla.cn/support/fsd",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 38,
+          "source": "text",
+          "contexts": [
+            "特斯拉辅助驾驶 | 特斯拉中国 Cybertruck Foundation Logo Cybertruck Foundation Lo",
+            "Foundation Logo Cybertruck Foundation Logo Cybertruck Logo 特斯拉辅助驾驶 在您的监管下，特斯拉辅助驾驶功能可以辅助您在多数情况下完成驾驶任务。了解具体功能介绍以及更多内容。 article D",
+            "o Cybertruck Foundation Logo Cybertruck Logo 特斯拉辅助驾驶 在您的监管下，特斯拉辅助驾驶功能可以辅助您在多数情况下完成驾驶任务。了解具体功能介绍以及更多内容。 article Driving Model S",
+            "-thumbnail.jpg 灰色 Tesla 标志 zh_cn 为获得最佳体验，建议升级或更换网络浏览器。 了解更多 特斯拉辅助驾驶 在您的监管下，特斯拉辅助驾驶功能可以辅助您在多数情况下完成驾驶任务，包括：车道保持、变换车道、环岛通行、进出匝道、绕过",
+            "灰色 Tesla 标志 zh_cn 为获得最佳体验，建议升级或更换网络浏览器。 了解更多 特斯拉辅助驾驶 在您的监管下，特斯拉辅助驾驶功能可以辅助您在多数情况下完成驾驶任务，包括：车道保持、变换车道、环岛通行、进出匝道、绕过车道内障碍物、在有/无交通信号"
+          ]
+        }
+      },
+      "keywords_code": {
+        "特斯拉辅助驾驶": {
+          "count": 4,
+          "source": "code",
+          "contexts": [
+            "://www.tesla.cn/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特斯拉辅助驾驶\",\"item\":\"https://www.tesla.cn/support/tesla-assisted-drivin",
+            "ttps://www.tesla.cn/support/tesla-assisted-driving\",\"name\":\"特斯拉辅助驾驶\",\"inLanguage\":\"zh-cn\",\"description\":\"在您的监管下，特斯拉辅助驾驶功能可以辅助您在",
+            "\"name\":\"特斯拉辅助驾驶\",\"inLanguage\":\"zh-cn\",\"description\":\"在您的监管下，特斯拉辅助驾驶功能可以辅助您在多数情况下完成驾驶任务。了解具体功能介绍以及更多内容。\",\"image\":\"https://digita"
+          ]
+        },
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_ca\",\"f",
+            "n_za\",\"zh_cn\",\"en\",\"nl_nl\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E",
+        "enable-fsd"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-support-fsd-subscriptions": {
+    "url": "https://www.tesla.cn/support/full-self-driving-subscriptions",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "subscription": {
+          "count": 5,
+          "source": "code",
+          "contexts": [
+            "List\",\"@id\":\"https://www.tesla.cn/support/full-self-driving-subscriptions#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positi",
+            "404\",\"item\":\"https://www.tesla.cn/support/full-self-driving-subscriptions\"}]},{\"@type\":\"WebPage\",\"@id\":\"https://www.tesla.cn/support",
+            "Page\",\"@id\":\"https://www.tesla.cn/support/full-self-driving-subscriptions\",\"url\":\"https://www.tesla.cn/support/full-self-driving-sub"
+          ]
+        },
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_au\",\"d",
+            "n_ae\",\"en_gb\",\"he_il\",\"en\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-fsd-landing": {
+    "url": "https://www.tesla.cn/fsd",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {
+        "FSD": {
+          "count": 5,
+          "source": "code",
+          "contexts": [
+            "aph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.tesla.cn/fsd#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"positio",
+            "tem\",\"position\":2,\"name\":\"404\",\"item\":\"https://www.tesla.cn/fsd\"}]},{\"@type\":\"WebPage\",\"@id\":\"https://www.tesla.cn/fsd\",\"ur",
+            "a.cn/fsd\"}]},{\"@type\":\"WebPage\",\"@id\":\"https://www.tesla.cn/fsd\",\"url\":\"https://www.tesla.cn/fsd\",\"name\":\"404\",\"inLanguage\""
+          ]
+        },
+        "China": {
+          "count": 2,
+          "source": "code",
+          "contexts": [
+            "\\u0003\",\"suppressDeprecationErrors\":true,\"tesla_forms\":{\"is_china_domain\":true},\"tesla_locale_existing\":{\"locale\":[\"en_au\",\"d",
+            "n_ae\",\"en_gb\",\"he_il\",\"en\",\"en_us\"]},\"tesla_mega_menu\":{\"is_china_domain\":true,\"is_d8\":true,\"is_menu_visible\":true,\"mega_menu"
+          ]
+        }
+      },
+      "option_codes": [],
+      "fsd_identifiers": [
+        "//www.tesla.cn/fsd",
+        "O/2fjHQYKRq5deSDAOsAfsDmgPZAVmBG4E"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-model3-fsd": {
+    "url": "https://www.tesla.cn/ownersmanual/model3/zh_cn_us/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-modely-fsd": {
+    "url": "https://www.tesla.cn/ownersmanual/modely/zh_cn_us/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-2020-modely-fsd": {
+    "url": "https://www.tesla.cn/ownersmanual/2020_2024_modely/zh_cn_us/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-model3-home": {
+    "url": "https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-E5FF5E84-6AAC-43E6-B7ED-EC1E9AEB17B7.html",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 3,
+          "source": "text",
+          "contexts": [
+            "驻车辅助 车辆保持 牵引力控制 加速模式 悬架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊",
+            "持 牵引力控制 加速模式 悬架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅",
+            "架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅助驾驶 限制和警告 主动安全"
+          ]
+        },
+        "城市道路": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "道标线缺失、褪色或模糊不清，则不得使用 辅助转向 。虽然 辅助转向 也可以在乡村道路（带中心线或草地路肩）、住宅区街道、城市道路等非受控道路启用，但您可能对其使用效果感到不满意或不确定。使用此功能时，必须注意路况，专心驾驶车辆，双手放在方向盘上，以"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "fsd_opt_in"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-sitemap": {
+    "url": "https://www.tesla.cn/ownersmanual/sitemap.xml",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-m3-index-zhcn": {
+    "url": "https://www.tesla.cn/ownersmanual/model3/zh_cn/index.html",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 3,
+          "source": "text",
+          "contexts": [
+            "驻车辅助 车辆保持 牵引力控制 加速模式 悬架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊",
+            "持 牵引力控制 加速模式 悬架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅",
+            "架 赛道模式 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅助驾驶 限制和警告 主动安全"
+          ]
+        },
+        "China": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "Manual Model 3 车主手册 MODEL 3 2024+ 车主手册 软件版本： 2026.26.300.12 China 使用本车主手册 Model 3 车主手册 使用本车主手册 概述 外表面 内部 触摸屏 车内电子设备 车辆状态 语音命令"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "fsd_opt_in"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-m3-index-zhcnus": {
+    "url": "https://www.tesla.cn/ownersmanual/model3/zh_cn_us/index.html",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "com-manual-m3-index-zhcn": {
+    "url": "https://www.tesla.com/ownersmanual/model3/zh_cn/index.html",
+    "status": 403,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-m3-fsd-zhcn": {
+    "url": "https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 102,
+          "source": "text",
+          "contexts": [
+            "﻿ 特斯拉辅助驾驶 （如配备） Model 3 Owner's Manual 特斯拉辅助驾驶 （如配备） 注 根据市场区域、生产日期、车辆",
+            "﻿ 特斯拉辅助驾驶 （如配备） Model 3 Owner's Manual 特斯拉辅助驾驶 （如配备） 注 根据市场区域、生产日期、车辆配置、购买的选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉",
+            "助驾驶 （如配备） 注 根据市场区域、生产日期、车辆配置、购买的选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶",
+            "选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶 启用后可以辅助 Model 3 在多数情况下完成驾驶任务（包括车",
+            "件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶 启用后可以辅助 Model 3 在多数情况下完成驾驶任务（包括车道保持、变换车道、环岛"
+          ]
+        },
+        "树懒": {
+          "count": 2,
+          "source": "text",
+          "contexts": [
+            "选定的速度设定外， Model 3 还会利用导航数据、道路上的其他车辆的速度以及限速标志来确定速度。 默认的速度设定为 树懒 。 更改速度设定： 在 特斯拉辅助驾驶 启用的情况下，在触摸屏上点击 辅助驾驶 。 点击 控制 > 辅助驾驶 。 向左",
+            "设定后，下次使用 特斯拉辅助驾驶 时将默认选择该设定。选定的速度设定还与您的驾驶员设定相关联（请参阅 驾驶员设定 ）。 树懒 ： Model 3 以小于等于限速的速度行驶。 轻松 ： Model 3 在慢车道行驶，且变道最少。 标准 ： Mod"
+          ]
+        },
+        "城市道路": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "转向 不同， 特斯拉辅助驾驶 指能适应多种驾驶场景。您可以在各类道路上使用 特斯拉辅助驾驶 ，包括乡村道路、住宅区街道、城市道路、城市快速路以及高速公路。对于五座版车辆，车道宽度必须大于等于 2.0 米。 警告 某些情况下可能需要驾驶员干预，例如在"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "ABOUT_FSD_CHINA",
+        "ABOUT_FSD_CHINA__GUID-04C96640-8613-42E6-B21F-EB49EF80DE3D",
+        "ABOUT_FSD_CHINA__GUID-07FD6517-F16F-4756-B798-8DEA28B6128C",
+        "ABOUT_FSD_CHINA__GUID-125D4EB5-0BEB-454E-88CF-8F24A9670302",
+        "ABOUT_FSD_CHINA__GUID-18708FD6-5DB9-4F26-8D63-C9A4F428C87D",
+        "ABOUT_FSD_CHINA__GUID-299E1D05-C0DF-4D37-92AA-6895C9A0A535",
+        "ABOUT_FSD_CHINA__GUID-2BE9D65B-6275-48EE-BCEA-BCEABC315F41",
+        "ABOUT_FSD_CHINA__GUID-302A8184-E9C1-417C-8239-7269F529D597",
+        "ABOUT_FSD_CHINA__GUID-372C0F6E-C3F8-4A1D-AB7A-048A0243B55A",
+        "ABOUT_FSD_CHINA__GUID-3E47435E-B07F-4D28-9FB1-8F6B07DC9C26",
+        "ABOUT_FSD_CHINA__GUID-43CA7710-A871-438C-ADAC-D607E566C02A",
+        "ABOUT_FSD_CHINA__GUID-5345F6A2-571B-4975-B6C6-0FE7596F2FDF",
+        "ABOUT_FSD_CHINA__GUID-57F2203D-0C42-4407-9062-FACA893F50C9",
+        "ABOUT_FSD_CHINA__GUID-64BCE9F0-112D-4B83-8F35-9E1CD7FD64B5",
+        "ABOUT_FSD_CHINA__GUID-6571BD47-EC13-46D2-978A-FACC83DE63D0",
+        "ABOUT_FSD_CHINA__GUID-6BFB46D1-309A-4629-A5CF-D4C6AF41F4E4",
+        "ABOUT_FSD_CHINA__GUID-8AAF8DCC-CDBF-445B-9667-0046C49C677C",
+        "ABOUT_FSD_CHINA__GUID-94369D88-E837-4F87-A9E9-4830A428A90E",
+        "ABOUT_FSD_CHINA__GUID-98FA281D-D146-474A-963B-FAC8E22C67FC",
+        "ABOUT_FSD_CHINA__GUID-A4B93B07-E90A-4A4F-ADBF-EEBF9E92AA8C",
+        "ABOUT_FSD_CHINA__GUID-AD9C9325-B6B5-4C01-AC41-5B81710FACD6",
+        "ABOUT_FSD_CHINA__GUID-BFDFAD22-6A0F-4982-B277-8923FEC6E3C7",
+        "ABOUT_FSD_CHINA__GUID-C6E573CC-283A-477C-A283-51878BFA601C",
+        "ABOUT_FSD_CHINA__GUID-CDFCC906-ED7A-4AE3-8C69-4977DE21FCED",
+        "ABOUT_FSD_CHINA__GUID-CF916A48-77CA-4AF4-ACB6-64E8FBFCB257",
+        "ABOUT_FSD_CHINA__GUID-D0107F34-D899-45EC-AB11-3CBD3E3FB5BB",
+        "ABOUT_FSD_CHINA__GUID-D906F388-BEAE-4867-A62D-4E03884912F5",
+        "ABOUT_FSD_CHINA__GUID-DB85FD70-067C-4F3F-BC23-D9C04AA738A6",
+        "ABOUT_FSD_CHINA__GUID-DEF49DD4-AB34-492C-B9DB-C3EAA236ABE1",
+        "ABOUT_FSD_CHINA__GUID-E32A9A0C-B9A1-4D1C-85E5-AF164BB71D6C",
+        "ABOUT_FSD_CHINA__GUID-E439895B-02AB-4C10-BA58-161C434709F0",
+        "ABOUT_FSD_CHINA__GUID-EE9ABFFE-BC95-4690-9D0E-2C279AE10967",
+        "ABOUT_FSD_CHINA__GUID-FBD5A1EE-4948-46AF-A60D-CBEE4644EC50",
+        "ABOUT_FSD_CHINA__d7e19",
+        "ABOUT_FSD_CHINA__d8e63",
+        "ABOUT_FSD_CHINA__d8e81",
+        "ABOUT_FSD_CHINA__d8e96",
+        "CHOOSINGFSDPROFILE",
+        "CHOOSINGFSDPROFILE__d14e18",
+        "CHOOSINGFSDPROFILE__d7e19",
+        "CHOOSINGFSDPROFILE__d8e63",
+        "CHOOSINGFSDPROFILE__d8e674",
+        "CHOOSINGFSDPROFILE__d8e676",
+        "CHOOSINGFSDPROFILE__d8e729",
+        "CHOOSINGFSDPROFILE__d8e731",
+        "CHOOSINGFSDPROFILE__d8e734",
+        "STARTFSDFROMTOUCHSCREEN",
+        "STARTFSDFROMTOUCHSCREEN__d7e19",
+        "STARTFSDFROMTOUCHSCREEN__d8e27",
+        "STARTFSDFROMTOUCHSCREEN__d8e63",
+        "STARTFSDFROMTOUCHSCREEN__d8e666",
+        "fsd_max_speed",
+        "fsd_opt_in",
+        "fsd_panel",
+        "fsd_profile_selection",
+        "start_fsd_from_park",
+        "start_fsd_from_park_always_require_brake_confirm"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-my-fsd-zhcn": {
+    "url": "https://www.tesla.cn/ownersmanual/modely/zh_cn/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 101,
+          "source": "text",
+          "contexts": [
+            "﻿ 特斯拉辅助驾驶 （如配备） Model Y Owner's Manual 特斯拉辅助驾驶 （如配备） 注 根据市场区域、生产日期、车辆",
+            "﻿ 特斯拉辅助驾驶 （如配备） Model Y Owner's Manual 特斯拉辅助驾驶 （如配备） 注 根据市场区域、生产日期、车辆配置、购买的选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉",
+            "助驾驶 （如配备） 注 根据市场区域、生产日期、车辆配置、购买的选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶",
+            "选装件、 辅助驾驶 硬件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶 启用后可以辅助 Model Y 在多数情况下完成驾驶任务（包括车",
+            "件和软件版本，您的车辆可能未配备 特斯拉辅助驾驶 ，或者相关功能的表现与说明有所不同。 父主题： 特斯拉辅助驾驶 关于 特斯拉辅助驾驶 在您的监管下， 特斯拉辅助驾驶 启用后可以辅助 Model Y 在多数情况下完成驾驶任务（包括车道保持、变换车道、环岛"
+          ]
+        },
+        "树懒": {
+          "count": 2,
+          "source": "text",
+          "contexts": [
+            "选定的速度设定外， Model Y 还会利用导航数据、道路上的其他车辆的速度以及限速标志来确定速度。 默认的速度设定为 树懒 。 更改速度设定： 在 特斯拉辅助驾驶 启用的情况下，在触摸屏上点击 辅助驾驶 。 点击 控制 > 辅助驾驶 。 向左",
+            "设定后，下次使用 特斯拉辅助驾驶 时将默认选择该设定。选定的速度设定还与您的驾驶员设定相关联（请参阅 驾驶员设定 ）。 树懒 ： Model Y 以小于等于限速的速度行驶。 轻松 ： Model Y 在慢车道行驶，且变道最少。 标准 ： Mod"
+          ]
+        },
+        "城市道路": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "转向 不同， 特斯拉辅助驾驶 指能适应多种驾驶场景。您可以在各类道路上使用 特斯拉辅助驾驶 ，包括乡村道路、住宅区街道、城市道路、城市快速路以及高速公路。对于五座版车辆，车道宽度必须大于等于 2.0 米 ，对于六座版车辆则必须大于等于 2.2米 。"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "ABOUT_FSD_CHINA",
+        "ABOUT_FSD_CHINA__GUID-04C96640-8613-42E6-B21F-EB49EF80DE3D",
+        "ABOUT_FSD_CHINA__GUID-07FD6517-F16F-4756-B798-8DEA28B6128C",
+        "ABOUT_FSD_CHINA__GUID-125D4EB5-0BEB-454E-88CF-8F24A9670302",
+        "ABOUT_FSD_CHINA__GUID-18708FD6-5DB9-4F26-8D63-C9A4F428C87D",
+        "ABOUT_FSD_CHINA__GUID-299E1D05-C0DF-4D37-92AA-6895C9A0A535",
+        "ABOUT_FSD_CHINA__GUID-2BE9D65B-6275-48EE-BCEA-BCEABC315F41",
+        "ABOUT_FSD_CHINA__GUID-302A8184-E9C1-417C-8239-7269F529D597",
+        "ABOUT_FSD_CHINA__GUID-372C0F6E-C3F8-4A1D-AB7A-048A0243B55A",
+        "ABOUT_FSD_CHINA__GUID-3E47435E-B07F-4D28-9FB1-8F6B07DC9C26",
+        "ABOUT_FSD_CHINA__GUID-43CA7710-A871-438C-ADAC-D607E566C02A",
+        "ABOUT_FSD_CHINA__GUID-5345F6A2-571B-4975-B6C6-0FE7596F2FDF",
+        "ABOUT_FSD_CHINA__GUID-57F2203D-0C42-4407-9062-FACA893F50C9",
+        "ABOUT_FSD_CHINA__GUID-64BCE9F0-112D-4B83-8F35-9E1CD7FD64B5",
+        "ABOUT_FSD_CHINA__GUID-6571BD47-EC13-46D2-978A-FACC83DE63D0",
+        "ABOUT_FSD_CHINA__GUID-6BFB46D1-309A-4629-A5CF-D4C6AF41F4E4",
+        "ABOUT_FSD_CHINA__GUID-8AAF8DCC-CDBF-445B-9667-0046C49C677C",
+        "ABOUT_FSD_CHINA__GUID-94369D88-E837-4F87-A9E9-4830A428A90E",
+        "ABOUT_FSD_CHINA__GUID-98FA281D-D146-474A-963B-FAC8E22C67FC",
+        "ABOUT_FSD_CHINA__GUID-9FEAB1D1-5C2D-4D43-B730-94EFD79927FF",
+        "ABOUT_FSD_CHINA__GUID-A4B93B07-E90A-4A4F-ADBF-EEBF9E92AA8C",
+        "ABOUT_FSD_CHINA__GUID-AD9C9325-B6B5-4C01-AC41-5B81710FACD6",
+        "ABOUT_FSD_CHINA__GUID-BFDFAD22-6A0F-4982-B277-8923FEC6E3C7",
+        "ABOUT_FSD_CHINA__GUID-C6E573CC-283A-477C-A283-51878BFA601C",
+        "ABOUT_FSD_CHINA__GUID-CDFCC906-ED7A-4AE3-8C69-4977DE21FCED",
+        "ABOUT_FSD_CHINA__GUID-CF916A48-77CA-4AF4-ACB6-64E8FBFCB257",
+        "ABOUT_FSD_CHINA__GUID-D0107F34-D899-45EC-AB11-3CBD3E3FB5BB",
+        "ABOUT_FSD_CHINA__GUID-D906F388-BEAE-4867-A62D-4E03884912F5",
+        "ABOUT_FSD_CHINA__GUID-DB85FD70-067C-4F3F-BC23-D9C04AA738A6",
+        "ABOUT_FSD_CHINA__GUID-DEF49DD4-AB34-492C-B9DB-C3EAA236ABE1",
+        "ABOUT_FSD_CHINA__GUID-E32A9A0C-B9A1-4D1C-85E5-AF164BB71D6C",
+        "ABOUT_FSD_CHINA__GUID-E439895B-02AB-4C10-BA58-161C434709F0",
+        "ABOUT_FSD_CHINA__GUID-EE9ABFFE-BC95-4690-9D0E-2C279AE10967",
+        "ABOUT_FSD_CHINA__GUID-FBD5A1EE-4948-46AF-A60D-CBEE4644EC50",
+        "ABOUT_FSD_CHINA__d13e63",
+        "ABOUT_FSD_CHINA__d13e81",
+        "ABOUT_FSD_CHINA__d13e96",
+        "ABOUT_FSD_CHINA__d7e19",
+        "CHOOSINGFSDPROFILE",
+        "CHOOSINGFSDPROFILE__d12e18",
+        "CHOOSINGFSDPROFILE__d13e63",
+        "CHOOSINGFSDPROFILE__d13e674",
+        "CHOOSINGFSDPROFILE__d13e676",
+        "CHOOSINGFSDPROFILE__d13e729",
+        "CHOOSINGFSDPROFILE__d13e731",
+        "CHOOSINGFSDPROFILE__d13e734",
+        "CHOOSINGFSDPROFILE__d7e19",
+        "STARTFSDFROMTOUCHSCREEN",
+        "STARTFSDFROMTOUCHSCREEN__d13e27",
+        "STARTFSDFROMTOUCHSCREEN__d13e63",
+        "STARTFSDFROMTOUCHSCREEN__d13e666",
+        "STARTFSDFROMTOUCHSCREEN__d7e19",
+        "fsd_max_speed",
+        "fsd_opt_in",
+        "fsd_panel",
+        "fsd_profile_selection",
+        "start_fsd_from_park",
+        "start_fsd_from_park_always_require_brake_confirm"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-my-index-zhcn": {
+    "url": "https://www.tesla.cn/ownersmanual/modely/zh_cn/index.html",
+    "status": 200,
+    "signals": {
+      "keywords_text": {
+        "特斯拉辅助驾驶": {
+          "count": 3,
+          "source": "text",
+          "contexts": [
+            "动和停止 驻车辅助 车辆保持 牵引力控制 加速模式 悬架 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊",
+            "助 车辆保持 牵引力控制 加速模式 悬架 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅",
+            "速模式 悬架 驾驶员设定 主动防护前罩 旅程信息 后置摄像头 行人警示系统 特斯拉辅助驾驶 特斯拉辅助驾驶 （如配备） 特斯拉辅助驾驶 限制 其他 辅助驾驶 功能 关于 辅助驾驶 主动巡航控制 辅助转向 辅助泊车 召唤功能 辅助驾驶 限制和警告 主动安全"
+          ]
+        },
+        "China": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "Manual Model Y 车主手册 MODEL Y 2025+ 车主手册 软件版本： 2026.26.300.12 China 使用本车主手册 Model Y 车主手册 使用本车主手册 概述 外表面 内部 触摸屏 车内电子设备 车辆状态 语音命令"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "fsd_opt_in"
+      ],
+      "availability_lists": [],
+      "mentions_china": true,
+      "price_mentions": []
+    }
+  },
+  "cn-manual-my-index-zhcnus": {
+    "url": "https://www.tesla.cn/ownersmanual/modely/zh_cn_us/index.html",
+    "status": 404,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "us-support-autopilot": {
+    "url": "https://www.tesla.com/support/autopilot",
+    "status": 403,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "us-support-fsd-subscriptions": {
+    "url": "https://www.tesla.com/support/full-self-driving-subscriptions",
+    "status": 403,
+    "signals": {
+      "keywords_text": {
+        "subscription": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "n to access \"http://www.tesla.com/support/full-self-driving-subscriptions\" on this server. Reference #18.cdab3717.1796917030.34a15b7"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "us-fsd-landing": {
+    "url": "https://www.tesla.com/fsd",
+    "status": 403,
+    "signals": {
+      "keywords_text": {
+        "FSD": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "d You don't have permission to access \"http://www.tesla.com/fsd\" on this server. Reference #18.cdab3717.1796917041.34a1ebf2"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [
+        "//www.tesla.com/fsd"
+      ],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "us-model3-design": {
+    "url": "https://www.tesla.com/model3/design",
+    "status": 403,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "hk-support-fsd-subscriptions": {
+    "url": "https://www.tesla.com/zh_hk/support/full-self-driving-subscriptions",
+    "status": 403,
+    "signals": {
+      "keywords_text": {
+        "subscription": {
+          "count": 1,
+          "source": "text",
+          "contexts": [
+            "ccess \"http://www.tesla.com/zh_hk/support/full-self-driving-subscriptions\" on this server. Reference #18.c9ab3717.1796917062.da9f71e"
+          ]
+        }
+      },
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  },
+  "us-ai": {
+    "url": "https://www.tesla.com/AI",
+    "status": 403,
+    "signals": {
+      "keywords_text": {},
+      "keywords_code": {},
+      "option_codes": [],
+      "fsd_identifiers": [],
+      "availability_lists": [],
+      "mentions_china": false,
+      "price_mentions": []
+    }
+  }
+}
